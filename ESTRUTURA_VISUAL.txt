@@ -1,0 +1,157 @@
+```
+🧘 SERENIDADEIA - ESTRUTURA ETAPA 1 (CONCLUÍDA)
+════════════════════════════════════════════════════════════════
+
+serenidadeIA/
+│
+├── 📄 pubspec.yaml ✅
+│   └── Todas as dependências: flutter_riverpod, go_router, google_fonts, etc.
+│
+├── 📄 main.dart ✅
+│   └── Ponto de entrada com ProviderScope + MaterialApp + Tema
+│
+├── 📄 README.md ✅
+│   └── Documentação completa da arquitetura
+│
+├── 📄 SETUP_RAPIDO.md ✅
+│   └── Guia de instalação e troubleshooting
+│
+├── 📄 ETAPA1_CHECKLIST.md ✅
+│   └── Checklist detalhado do que foi feito e próximos passos
+│
+├── 📄 .gitignore ✅
+│   └── Configurado para Flutter/Dart
+│
+├── 📁 lib/
+│   │
+│   ├── 📁 core/ (INFRAESTRUTURA & CONFIGURAÇÃO)
+│   │   │
+│   │   ├── 📁 theme/ ✅
+│   │   │   ├── app_colors.dart ✅ (Paleta "Calm Tech")
+│   │   │   │   ├── Lavanda (primária)
+│   │   │   │   ├── Verde Menta (secundária)
+│   │   │   │   ├── Azul Sereno (terciária)
+│   │   │   │   └── Tons Neutros
+│   │   │   │
+│   │   │   ├── app_theme.dart ✅ (ThemeData Completo)
+│   │   │   │   ├── ColorScheme customizado
+│   │   │   │   ├── TextTheme (Poppins + Nunito)
+│   │   │   │   ├── AppBar Theme (soft)
+│   │   │   │   ├── Button Themes (elevated, text, outlined)
+│   │   │   │   ├── Input Decoration Theme
+│   │   │   │   ├── Card Theme (soft shadows)
+│   │   │   │   ├── BottomNavBar Theme
+│   │   │   │   ├── Dialog & BottomSheet Themes
+│   │   │   │   └── Chip, Slider, Progress Indicator Themes
+│   │   │   │
+│   │   │   └── theme.dart ✅ (Barrel Export)
+│   │   │
+│   │   ├── 📁 router/ ⏳
+│   │   │   └── (A ser implementado na ETAPA 2)
+│   │   │
+│   │   ├── 📁 constants/ ✅
+│   │   │   ├── app_constants.dart ✅
+│   │   │   │   ├── Padding & Spacing (4, 8, 16, 24, 32)
+│   │   │   │   ├── Icon Sizes
+│   │   │   │   ├── Border Radius
+│   │   │   │   ├── Animation Durations
+│   │   │   │   ├── Elevation
+│   │   │   │   └── Breakpoints Responsivos
+│   │   │   │
+│   │   │   ├── app_strings.dart ✅ (Textos em Português)
+│   │   │   │   ├── Navigation tabs
+│   │   │   │   ├── Home page strings
+│   │   │   │   ├── Activities strings
+│   │   │   │   ├── Chat page strings
+│   │   │   │   ├── Profile strings
+│   │   │   │   └── Buttons & Messages
+│   │   │   │
+│   │   │   └── constants.dart ✅ (Barrel Export)
+│   │   │
+│   │   └── 📁 extensions/ ✅
+│   │       └── extensions.dart ✅
+│   │           ├── DateTimeExtension (getGreeting, formatting)
+│   │           ├── StringExtension (capitalize, validation)
+│   │           ├── ListExtension (isEmpty, firstOrNull)
+│   │           └── NumExtension (ms, seconds, precision)
+│   │
+│   ├── 📁 features/ (FUNCIONALIDADES)
+│   │   │
+│   │   ├── 📁 home/
+│   │   │   ├── presentation/
+│   │   │   │   ├── pages/ ⏳
+│   │   │   │   │   └── home_page.dart (ETAPA 2)
+│   │   │   │   └── widgets/ ⏳
+│   │   │   │       ├── mood_tracker.dart (ETAPA 2)
+│   │   │   │       └── daily_phrase_card.dart (ETAPA 2)
+│   │   │   ├── domain/ (Futura: UseCases, Entities)
+│   │   │   └── data/ (Futura: Repositories)
+│   │   │
+│   │   ├── 📁 activities/
+│   │   │   ├── presentation/
+│   │   │   │   ├── pages/ ⏳
+│   │   │   │   │   └── activities_page.dart (ETAPA 3)
+│   │   │   │   └── widgets/ ⏳
+│   │   │   │       ├── breathing_exercise.dart
+│   │   │   │       ├── journaling_tool.dart
+│   │   │   │       └── nature_sounds.dart
+│   │   │   ├── domain/
+│   │   │   └── data/
+│   │   │
+│   │   ├── 📁 chat/
+│   │   │   ├── presentation/
+│   │   │   │   ├── pages/ ⏳
+│   │   │   │   │   └── chat_page.dart (ETAPA 4)
+│   │   │   │   └── widgets/ ⏳
+│   │   │   │       ├── chat_bubble.dart
+│   │   │   │       └── paywall.dart
+│   │   │   ├── domain/
+│   │   │   └── data/
+│   │   │
+│   │   └── 📁 profile/
+│   │       ├── presentation/
+│   │       │   ├── pages/ ⏳
+│   │       │   │   └── profile_page.dart (ETAPA 5)
+│   │       │   └── widgets/ ⏳
+│   │       │       └── settings_tile.dart
+│   │       ├── domain/
+│   │       └── data/
+│   │
+│   └── 📁 shared/ (COMPONENTES COMPARTILHADOS)
+│       ├── 📁 widgets/ ⏳
+│       │   ├── app_scaffold.dart (ETAPA 2)
+│       │   ├── custom_app_bar.dart (ETAPA 2)
+│       │   └── glassmorphic_card.dart (ETAPA 2)
+│       │
+│       └── 📁 providers/ ✅
+│           └── app_providers.dart ✅ (Riverpod Providers)
+│               ├── userNameProvider
+│               ├── currentMoodProvider
+│               ├── themeModeProvider
+│               ├── isPremiumProvider
+│               └── isAuthenticatedProvider
+│
+└── 📁 assets/
+    └── 📁 fonts/ (A adicionar: Poppins, Nunito)
+
+════════════════════════════════════════════════════════════════
+✅ = CONCLUÍDO
+⏳ = PRÓXIMO (ETAPA 2+)
+════════════════════════════════════════════════════════════════
+
+ESTATÍSTICAS ETAPA 1:
+─────────────────────
+📊 Arquivos Criados:     15+
+📊 Linhas de Código:    ~3000+
+📊 Funcionalidades:      Design System completo
+📊 Padrões:             Clean Architecture, Feature-First
+📊 State Management:     Riverpod (setup pronto)
+📊 Documentação:         README, SETUP, CHECKLIST
+
+PRÓXIMA ETAPA 2:
+────────────────
+→ Implementar GoRouter
+→ Criar ScaffoldWithNavBar
+→ Home Page com Mood Tracker e Daily Phrase Card
+→ Micro-interações com flutter_animate
+```
